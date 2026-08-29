@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Express - Comida Rápida</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Meta Tags para PWA y Dispositivos Móviles -->
+    <meta name="theme-color" content="#d63031">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Sabor Express">
+    <link rel="apple-touch-icon" href="instalar/icon-192.jpg">
+
+    <!-- Link para instalar a pantalla (PWA Manifest) -->
+    <link rel="manifest" href="instalar/manifest.json">
+</head>
+<body>
+
+    <header>
+        <h1>🍔 Sabor Express</h1>
+        <p>¡Las mejores hamburguesas y platillos hasta la puerta de tu casa!</p>
+    </header>
+
+    <!-- Sección de Portada (Banner Principal) -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h2>El antojo perfecto, a solo un clic</h2>
+            <p>Carne 100% a la parrilla, ingredientes frescos y el mejor sabor artesanal.</p>
+        </div>
+    </section>
+
+    <main>
+        <!-- Menú de Comida -->
+        <section class="menu-section">
+            <h2>Nuestro Menú</h2>
+            <div class="products-grid" id="product-list">
+                <!-- Se llenará dinámicamente con JavaScript -->
+            </div>
+        </section>
+
+        <!-- Carrito de Compras -->
+        <section class="cart-section">
+            <h2>Tu Carrito</h2>
+            <ul class="cart-items" id="cart-items">
+                <li style="color: #747d8c; justify-content: center;">El carrito está vacío</li>
+            </ul>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="realizarPedido()">Realizar Pedido</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+    <!-- Script para instalar a pantalla (PWA) -->
+    <script src="instalar/pwa.js"></script>
+</body>
+</html>
